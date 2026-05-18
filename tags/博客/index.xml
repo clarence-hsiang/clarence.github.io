@@ -7,14 +7,6 @@
     <generator>Hugo -- 0.155.1</generator>
     <language>zh-cn</language>
     <copyright>Clarence | 联系邮箱: clarencehsiang@gmail.com</copyright>
-    <lastBuildDate>Mon, 02 Feb 2026 12:30:00 +0800</lastBuildDate>
     <atom:link href="http://localhost:1313/tags/%E5%8D%9A%E5%AE%A2/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>我的第一篇文章</title>
-      <link>http://localhost:1313/posts/2026/02/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0/</link>
-      <pubDate>Mon, 02 Feb 2026 12:30:00 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2026/02/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0/</guid>
-      <description>这是我使用 Hugo 写的第一篇文章。</description>
-    </item>
   </channel>
 </rss>

@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>胡思乱想 on Clare&#39;s Soliloquy</title>
-    <link>http://localhost:1313/tags/%E8%83%A1%E6%80%9D%E4%B9%B1%E6%83%B3/</link>
+    <link>https://clarence-hsiang.github.io/tags/%E8%83%A1%E6%80%9D%E4%B9%B1%E6%83%B3/</link>
     <description>Recent content in 胡思乱想 on Clare&#39;s Soliloquy</description>
     <generator>Hugo -- 0.155.1</generator>
     <language>zh-cn</language>
     <copyright>Clarence | 联系邮箱: clarencehsiang@gmail.com</copyright>
     <lastBuildDate>Tue, 10 Mar 2026 15:31:01 +0800</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/%E8%83%A1%E6%80%9D%E4%B9%B1%E6%83%B3/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://clarence-hsiang.github.io/tags/%E8%83%A1%E6%80%9D%E4%B9%B1%E6%83%B3/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>一些思考</title>
-      <link>http://localhost:1313/posts/2026/03/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/</link>
+      <link>https://clarence-hsiang.github.io/posts/2026/03/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/</link>
       <pubDate>Tue, 10 Mar 2026 15:31:01 +0800</pubDate>
-      <guid>http://localhost:1313/posts/2026/03/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/</guid>
+      <guid>https://clarence-hsiang.github.io/posts/2026/03/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/</guid>
       <description>近期对未来的一些胡思乱想</description>
     </item>
   </channel>
