@@ -1,20 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Clare&#39;s Blog</title>
+    <title>Clare&#39;s Soliloquy</title>
     <link>https://clarence-hsiang.github.io/</link>
-    <description>Recent content on Clare&#39;s Blog</description>
+    <description>Recent content on Clare&#39;s Soliloquy</description>
     <generator>Hugo -- 0.155.1</generator>
     <language>zh-cn</language>
-    <copyright>2026 Clare</copyright>
-    <lastBuildDate>Tue, 10 Mar 2026 15:31:01 +0800</lastBuildDate>
+    <copyright>Clarence | 联系邮箱: clarencehsiang@gmail.com</copyright>
     <atom:link href="https://clarence-hsiang.github.io/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>一些思考</title>
-      <link>https://clarence-hsiang.github.io/posts/2026/03/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/</link>
-      <pubDate>Tue, 10 Mar 2026 15:31:01 +0800</pubDate>
-      <guid>https://clarence-hsiang.github.io/posts/2026/03/%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/</guid>
-      <description>近期对未来的一些胡思乱想</description>
-    </item>
   </channel>
 </rss>
